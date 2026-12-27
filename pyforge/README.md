@@ -13,6 +13,7 @@ default. Numeric fields can constrain the minimum and maximum. The CLI
 validates the whole file before writing output, so it is suited to inputs that
 fit in memory. It does not execute expressions from configuration.
 
-The regression corpus covers for source names, types,
-defaults, required fields, ranges, Unicode, and malformed values. Only the
-Python standard library is required.
+`fixtures/cases.jsonl` holds 422 synthetic cases. They are many variations on a few
+scenarios, such as an out-of-range integer or a Unicode default, and contain no real data. One
+test loops over all of them, so the runner counts them as a single test.
+Only the Python standard library is required.
